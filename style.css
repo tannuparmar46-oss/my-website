@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin: 15px 0;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 10px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f2f2f2;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+li span {
+  flex: 1;
+  cursor: pointer;
+}
+
+li input {
+  flex: 1;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li button {
+  background: red;
+  border: none;
+  color: white;
+  padding: 3px 7px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* filters */
+.filters {
+  margin-top: 10px;
+}
+
+.filters button {
+  margin: 3px;
+  background: #ddd;
+  color: black;
+}
+
+.clear-btn {
+  margin-top: 10px;
+  background: red;
+}
+
+/* dark mode */
+body.dark {
+  background: #121212;
+}
+
+body.dark .container {
+  background: #1e1e1e;
+  color: white;
+}
+
+body.dark input {
+  background: #333;
+  color: white;
+}
+
+/* responsive */
+@media (max-width: 500px) {
+  .container {
+    width: 90%;
+  }
+
+  .input-section {
+    flex-direction: column;
+  }
+}
